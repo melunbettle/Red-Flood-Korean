@@ -1,1 +1,5 @@
 ﻿
+ autonomous_state:0 "자치주"
+ semi_autonomous_state:0 "준자치주"
+ unlocks_espionage_operation_tt:0 "잠금 해제되는 §Y첩보 작전§!:\n"
+ invite_to_faction_tt:0 "우리 세력에 초청됨"
