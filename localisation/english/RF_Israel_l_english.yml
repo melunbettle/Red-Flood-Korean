@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  ISR_anarchism:0 "이스라엘 연방"
  ISR_anarchism_DEF:0 "이스라엘 연방"
  ISR_anarchism_ADJ:0 "이스라엘"
@@ -109,7 +109,7 @@ l_english:
  ISR_fund_yishuv_idea:0 "이슈브 기금"
  ISR_large_fams:0 "가족 혜택 확대"
  ISR_victoria_zion:0 "시온에 승리를!"
- ISR_armed_neutral:0 "무장중립"
+ ISR_armed_neutral:0 "무장 중립"
  ISR_einsteins_marxist_technocracy:0 "사회주의적 능력주의"
  ISR_arab_integration:0 "아랍인 흡수"
  ISR_socialist_propoganda:0 "사회주의 선전"
