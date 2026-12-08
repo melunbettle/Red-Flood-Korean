@@ -1,3 +1,5 @@
 ﻿l_english:
  hemisphere_occident:0 "서양"
  hemisphere_orient:0 "동양"
+ COUNTRY_SELECTION_CHARACTER_DESC_NAME: "$NAME|Y$"
+ COUNTRY_SELECTION_CHARACTER_DESC: "$NAME|Y$ $DESC|$\n$TRAITS_DESC|$"
