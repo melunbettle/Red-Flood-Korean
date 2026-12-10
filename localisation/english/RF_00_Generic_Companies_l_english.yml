@@ -34,7 +34,6 @@
  generic_tank_company:0 "전차 회사"
  generic_naval_company:0 "선박 회사"
  generic_fighter_company:0 "전투기 회사"
- generic_electronics_concern:0 "전자공학 회사"
  generic_mio_initial_trait_generic_artillery_offence_attack_organization:0 "공세용 야포 제조사"
  generic_mio_initial_trait_generic_artillery_offence_break_organization:0 "돌파용 야포 제조사"
  generic_mio_initial_trait_generic_artillery_offence_mass_organization:0 "염가형 야포 제조사"

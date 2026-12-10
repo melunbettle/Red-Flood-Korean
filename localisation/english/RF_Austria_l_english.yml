@@ -665,7 +665,6 @@
  AUS_strabag_organization:0 "$strabag$"
  AUS_kapsch_organization:0 "$kapsch$"
  AUS_kkStB_organization:0 "$kkStB$"
- AUS_steyr_organization:0 "$steyr$"
  AUS_aviatik_fighter_organization:0 "$aviatik_fighter$"
  AUS_aviatik_bomber_organization:0 "$aviatik_bomber$"
  AUS_rosenbauer_organization:0 "$rosenbauer$"

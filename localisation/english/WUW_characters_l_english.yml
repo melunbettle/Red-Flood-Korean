@@ -1,6 +1,5 @@
 ﻿l_english:
   available_scientist_tt: "§Y과학자§!로 §G사용 가능§!:"
-  available_scientist_one_line_tt: "$available_scientist_tt$ §Y$CHARACTER$§!"
   GER_Ludwig_Bieberbach: "루트비히 비버바흐"
   GER_Max_Planck: "막스 플랑크"
   GER_Fritz_Haber: "프리츠 하버"

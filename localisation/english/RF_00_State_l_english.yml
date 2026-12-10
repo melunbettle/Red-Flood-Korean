@@ -47,7 +47,6 @@
  UNLOCKED_SLOTS_STATE_EXTRA:0 "해당 주의 추가 슬롯: $NUM|Y$"
  PROVINCE_STATE_CATERGORY_TOOLTIP:1 "항목: $CATEGORY|Y$"
  PROVINCE_STATE_IMPASSABLE:1 "불가: §R병력 진입이 불가능§!"
- wasteland:0 "황무지"
  city:0 "도시 지역"
  city_mini:0 "도심"
  large_city:0 "밀집한 도시 지역"
