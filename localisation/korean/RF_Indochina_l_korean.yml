@@ -1,0 +1,49 @@
+﻿l_korean:
+#COUNTRY NAME#
+
+#JAPANESE OCCUPATION#
+DAI_JAP_despotism:0 "안남 제국"
+DAI_JAP_despotism_DEF:0 "안남 제국"
+DAI_JAP_despotism_ADJ:0 "안남"
+
+DAI_JAP_right_authoritarianism:0 "안남 제국"
+DAI_JAP_right_authoritarianism_DEF:0 "안남 제국"
+DAI_JAP_right_authoritarianism_ADJ:0 "안남"
+
+#ANTI-JAP FRONT#
+DAI_UAF_conservatism:0 "계몽해방전선"
+DAI_UAF_conservatism_DEF:0 "해방군"
+DAI_UAF_conservatism_ADJ:0 "계몽해방전선"
+
+#PARTIES#
+
+
+#LEADER DESCRIPTIONS#
+
+#IDEAS#
+
+#MINISTERS##
+
+##Companies##
+
+#EVENTS#
+
+dainam.1.b:0 "The unwholesome Japanese"
+
+
+dainam.3.d:0 "Today, disturbing notes have been sent to our high command which details the horrible treatment of the Viet people in the Hoang Sa and Truong Sa islands which have been occupied by the Japanese since the 1920s. With reports of the people there being worked, apparently to the bone, in order to collect resources such as coral and guano, as well as building military bases for the Japanese.\nThe island chains of Hoang Sa and Truong Sa have been isolated for some time now; we own no records about them and no signs of activities have been recorded. However this note states that large towns have been built on these islands with the Viet population being enslaved by the Imperial Japanese occupiers. According to the note, Chinese pirates have been engaging in small skirmishes with the Japanese forces, ostensibly owing to reports of Chinese people being captured and being tortured to death, or held for ransom.\nThe author of the note claims to be a Imperial Vietnamese Marine with his name being voided. Although High Command is suspicious of the note’s credibility, the brutality written in the note is... lurid, and several analysts have argued that the blueprints of the infrastructure being developed on the island are too detailed to just be a simple hoax. We can either decide to investigate the islands to find out the truth of these claims, or we can leave it be pending more concrete evidence. The choice is yours."    
+
+dainam.10.t:0 "고무 공급선"
+dainam.10.d:0 "The Makitton-Loc-Ninh Rubber Line was proposed in the early 1920s by French plantation owners. The railway would have connected Loc Ninh with the Makitton ports, making transporting goods efficient and safe.\nAfter 15 years, the Japanese Ministry of Infrastructure finally approved the concept. Construction began today, with help from the Hoa-Xa Viet-Nam company. They spearheaded the construction effort, as advisors and machines already arrived in Loc- Ninh. The project's prize is estimated at 10 million yen, which is funded by the Japanese Imperial Majesty himself and the French plantations in an effort to further civilize the nation.\nEmperor Nam-Hùng personally sent his top advisors and announced that recruitment has begun, creating new jobs in the area. \nThe blueprints based on older French ones, are currently being drawn. Experts say the new railway will surely increase our rubber production, doubling the current numbers, finally putting an end to banditry in the Bình-Duong and the Thu-Dau-Mot area. The Japanese expect to finish the project in 4 months."    
+dainam.10.a:0 "What am investment!"
+
+dainam.99.t:0 "새 사이공"
+dainam.99.desc:0 "대전쟁에서의 패배 직후 혼란 속에서 프랑스 정부는 안남을 능히 통제할 여력을 유지할 수 없게 되었습니다. A rising Japanese empire in the east, seeing the impending French debt situation caused by the mutually assured meat grinder that was the Western Front, offered to purchase the Indochinese colony. France, in its desperation, sold the colony for an undisclosed amount of money to the Empire of Japan. Almost immediately after the French withdrawal, the colony was occupied by the Imperial Japanese Army. According to Japanese reports, it was a liberation effort.\n\nIn 1918, the Treaty of Saigon was signed. It redrew the map of former French Indochina, establishing a Japanese-sponsored client state ruled by the Emperor [$Emperor_name] and ceding the city of Saigon to the Empire directly. In order to develop Saigon after destructive rebellions in 1917, the Japanese authorities offered contracts of servitude to the peasantry, who were heavily impoverished due to the chaos following the French defeat. Indochina’s population and economic stability. In return for being paid and given living quarters, Vietnamese peasants would be drawn into unhealthy working conditions under terms akin to slavery. While many have run the course of these contracts, they were only somewhat less desperately impoverished by the end of their indentures, leading to the formation of an urban slum in the edges of Saigon.\n\nSaigon was renamed to “Makitton” in 1925, and the city boomed in trade and wealth. Japanese immigration to Makitton skyrocketed, and the population of Japanese in Indochina has steadily increased for over a decade. New industrial sectors and modern living sectors slowly grown over the ruins and wreckage left by rebels in 1917.\n\nPlans for the controlled demolition of classical architecture were scrapped early, with the administration opted to preserve colonial French and Nguyen architecture while integrating their styles into the modern city center. Makitton, through prosperity born of forced industrialization and labour, has become known as the “Pearl of the Oriental”, a melting pot of French, Japanese, and native cultures.\n\nYesterday, the Japanese administration announced a three-year plan to prepare the city to be integrated as a prefecture to their ever expanding empire.Applauded in the city center, the proclamation has sent waves of discontent amongst the natives of Indochina rippling through the countryside. The Xac-Tex preempted any attempt at unseemly behavior within the city environs, but several demonstrations managed to gather in the surrounding countryside before being broken up."
+dainam.99.a:0 "이 시위가 일상이 되진 않으리란 점은 다행이군."
+
+dainam.101.t:0 "토쿄에서 온 요청"
+dainam.101.desc:0 "오늘, 토쿄의 대본영이 Phu Xuan에 있는 Imperial Defense Ministry에 접촉해 인력과 대량의 물자 지원을 요청했습니다. These supplies will be placed under IJA’s command in their effort to \"civilize the barbaric Chinese and their disorganized warlords that plague the nation\".\n\nThe majority of our Japanese High Command and the natives approve of this request, as it will definitely improve professionalism in the army. Some officers even state that this action will promote a good image about our nation abroad, liberating unfortunate nations, such as we were liberated years ago. The voting is still underway, but based on several reports, it will likely be in favor of the Japanese."
+dainam.101.a:0 "곧 베이징 관광을 떠나겠군!"
+dainam.101.b:0 "왜 일본을 위해 죽어야 하는가?"
+
+### DECISIONS ###

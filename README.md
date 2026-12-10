@@ -97,3 +97,17 @@ Syndicate - 조합 (혹은 명사형인 신디컷)
 <목록: 고유명사>
 
 Black Hundreds - 흑백단
+
+## 게임 언어와 배포
+
+HOI4 런처에서 한국어를 선택하고 Red Flood 원본과 이 번역 모드를 함께 켭니다. 본편의 공식 한국어 지원을 사용하므로 별도의 `Korean Language` 모드는 필요 없습니다.
+
+저장소 루트에서 `python tools/generate_korean_localisation.py .`를 실행하면 한국어 슬롯 파일을 갱신합니다. 같은 명령에 `--check`를 붙이면 생성 파일이 번역 원본과 일치하는지 확인할 수 있습니다.
+
+배포 폴더에 `localisation`, `gfx`, `interface`를 복사한 다음 아래 명령으로 한국어 현지화 파일을 생성합니다.
+
+```powershell
+python tools/generate_korean_localisation.py "<배포용 모드 폴더>"
+```
+
+번역 수정은 `localisation/english`와 `localisation/replace`의 `l_english` 파일에 반영합니다. `tools/world_news_override_keys.txt`에 있는 세계 뉴스는 `RF_00_World_News_l_english.yml`에서 편집합니다. 생성기가 해당 키를 한국어 우선 적용 파일에 넣습니다. 본편과 번호가 겹치는 일반 이벤트는 `tools/active_event_override_keys.txt`에서 관리합니다. 이벤트 문구는 각 국가·이벤트의 원본 번역 파일에서 편집합니다. 본편과 키가 겹쳐 레드 플러드의 문구가 우선해야 하는 지명·장비·기타 항목은 `tools/shared_rf_override_keys.txt`에서 관리합니다.

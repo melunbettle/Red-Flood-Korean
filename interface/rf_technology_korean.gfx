@@ -1,0 +1,23 @@
+bitmapfonts = {
+    # Red Flood uses these aliases in its technology interface.
+    bitmapfont_override = {
+        name = "hoi_20_RF_tech"
+        fontfiles = { "gfx/fonts/korean/hoi_20b" }
+        languages = { "l_korean" }
+    }
+    bitmapfont_override = {
+        name = "hoi_20w_RF_tech"
+        fontfiles = { "gfx/fonts/korean/hoi_20b" }
+        languages = { "l_korean" }
+    }
+    bitmapfont_override = {
+        name = "hoi_20w_RF_tech_ETA"
+        fontfiles = { "gfx/fonts/korean/hoi_20b" }
+        languages = { "l_korean" }
+    }
+    bitmapfont_override = {
+        name = "hoi_14_RF_tech"
+        fontfiles = { "gfx/fonts/korean/garamond_14" }
+        languages = { "l_korean" }
+    }
+}

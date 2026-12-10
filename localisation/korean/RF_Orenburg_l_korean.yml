@@ -1,0 +1,199 @@
+﻿l_korean:
+ 
+#COUNTRY NAME#
+
+ORE_uni_reactionism:0 "신성 루스"
+ORE_uni_reactionism_DEF:0 "신성 루스 차르국"
+ORE_uni_reactionism_ADJ:0 "러시아"
+
+ORE_subject:0 "오렌부르크 군사지구"
+ORE_subject_DEF:0 "오렌부르크 군사지구"
+ORE_subject_ADJ:0 "오렌부르크"
+
+#PARTIES#
+
+
+
+
+
+
+
+
+
+
+
+#LEADER DESCRIPTIONS#
+#IDEAS#
+ORE_kazakh_republic:0 "카자흐 공화국"
+ORE_kirghiz_nation:0 "키르기즈 민족"
+ORE_authentic_education:0 "참된 교육"
+ORE_centralised_republic:0 "중앙집권화 공화국"
+ORE_centralised_republic1:0 "중앙집권화 공화국"
+#MINISTERS#
+#head_of_government:0
+ORE_Khalel_Dosmuchamedov_hog:0 "할릴 다스무차디마프"
+ORE_Pyotr_Savickij_hog:0 "표트르 사비츠키"
+ORE_Ivan_Akulinin_hog:0 "이반 아쿨리닌"
+#foreign_minister:0
+ORE_Baktigerey_Kulmanov_for:0 "박티기리이 쿨마나프"
+ORE_Georges_Florovsky_for:0 "게오르기 플라랍스키"
+ORE_Gavriil_Yenborisov_hog:0 "가브릴 인바리사프"
+#economy_minister:0
+ORE_Nurgali_Ipmagambetov_eco:0 "누르갈리 이프마감비타프"
+ORE_Sergei_Efron_eco:0 "시르기이 예프란"
+ORE_Matvei_Martynov_eco:0 "마트비이 마르티나프"
+#security_minister
+ORE_Otynshy_Alzhanov_sec:0 "아틴쉬 알자나프"
+ORE_Anton_Kartashev_sec:0 "안탄 카르타쉬프"
+ORE_Aleksandr_Kravtsov_sec:0 "알렉산드르 크랍차프"
+#head_of_intel
+ORE_Karash_Gumar_int:0 "카라쉬 구마르"
+ORE_Pyotr_Suvchinsky_int:0 "표트르 수브친스키"
+ORE_Ivan_Shivtsov_int:0 "이반 쉽차프"
+#Military
+#chief_of_staff
+ORE_Gavriil_Yenborisov_cof:0 "가브릴 인바리사프"
+ORE_Matvei_Martynov_cof:0 "마트비이 마르티나프"
+#chief_of_army
+ORE_Aleksandr_Kravtsov_coa:0 "알렉산드르 크랍차프"
+ORE_Ivan_Shivtsov_coa:0 "이반 쉽차프"
+#chief_of_navy
+ORE_Caspian_Coastal_Patrol_con:0 "카스피야 해안순찰대"
+ORE_Aral_Coastal_Patrol_con:0 "아랄 해안순찰대"
+#chief_of_air_force
+ORE_Nikolay_Ragozin_coaf:0 "니칼라이 라고진"
+ORE_Bakhtyuras_Besikbayev_coaf:0 "바흐튜라스 베식바이프"
+#theorist
+ORE_Ivan_Akulinin_theorist:0 "이반 아쿨리닌"
+ORE_Nikolay_Ragozin_theorist:0 "니칼라이 라가진"
+#CUSTOM TOOLTIPS AND FLAGS#
+
+ORE_orinbor:0 "키르기즈-카이삭 분리주의자들이 소규모 내전에서 승리했습니다."
+
+#cores
+ORE_core_DKB:0 "남동연합에 대한 핵심주권 획득"
+ORE_core_SIB:0 "시비리에 대한 핵심주권 획득"
+ORE_core_CAT:0 "중앙아시아에 대한 핵심주권 획득"
+ORE_core_KAVEE:0 "캅카스 및 동유럽에 대한 핵심주권 획득"
+ORE_core_RUS:0 "러시아 본토에 대한 핵심주권 획득"
+ORE_core_STE:0 "대초원에 대한 핵심주권 획득"
+ORE_core_RFE:0 "몽골 및 러시아령 극동에 대한 핵심주권 획득"
+
+#DECISIONS (1.5 Update)#
+ORE_capital_decisions:0 "유라시아를 위한 수도"
+ORE_capital_orenburg:0 "오렌부르크 천도"
+ORE_capital_orsk:0 "오르스크 천도"
+ORE_capital_nizhny:0 "니즈니 노브고로트 천도"
+ORE_capital_yekaterinburg:0 "이카티린부르크 천도"
+ORE_capital_chelyabinsk:0 "칠랴빈스크 천도"
+
+#EVENTS#
+
+
+
+
+
+
+
+
+
+
+
+
+
+#FOCUSES#
+Orenburg_orinbors_peoples_republic_proclaimed:0 "오른보르의 인민공화국 선포"
+Orenburg_orinbors_peoples_republic_proclaimed_desc:0 "With the old warlord gone, now is our chance to free ourselves from the rotting corpse of Russia. The Orinbor People's Republic (not to be associated with heretic socialism) will be the cornerstone of a glorious future for the Kazakh people."
+
+
+#####DEFAULT FOCUSES#########
+Orenburg_army_effort:0 "Army Effort"
+Orenburg_army_effort_desc:0 "Despite the increasing possibilities of aerial and naval warfare, ground combat is still key in tomorrow's wars. With preparation, we can avoid reliving the hell of the trenches."
+Orenburg_equipment_effort:0 "Equipment Effort"
+Orenburg_equipment_effort_desc:0 "The limits for what equipment can be carried by infantry are constantly being pushed. We will focus on giving our troops the best tools available."
+Orenburg_motorization_effort:0 "Motorization Effort"
+Orenburg_motorization_effort_desc:0 "Mobility and protection are crucial to get infantry into and out of the field safely. Focusing on these developments will allow us to take action quickly."
+Orenburg_doctrine_effort:0 "Doctrine Effort"
+Orenburg_doctrine_effort_desc:0 "The military doctrines that defined ground combat in the Great War are outdated. We must put our greatest minds to the task of shaping the military thought of tomorrow."
+Orenburg_equipment_effort_2:0 "Equipment Effort II"
+Orenburg_equipment_effort_2_desc:0 "We will continue our efforts to ensure our infantry and support troops are armed with the best possible equipment of our time."
+Orenburg_mechanization_effort:0 "Mechanization Effort"
+Orenburg_mechanization_effort_desc:0 "Rethinking the possibilities of motorized infantry, we can push the limits of what vehicles can be constructed today."
+Orenburg_doctrine_effort_2:0 "Doctrine Effort II"
+Orenburg_doctrine_effort_2_desc:0 "The battlefield has changed not just in the interbellum years, but over the course of recent conflicts. We must continuously reevaluate our doctrines to reflect this."
+Orenburg_equipment_effort_3:0 "Equipment Effort III"
+Orenburg_equipment_effort_3_desc:0 "Instead of imitating or buying foreign equipment, we should aim to become world-leading in infantry weapons."
+Orenburg_armor_effort:0 "Armor Effort"
+Orenburg_armor_effort_desc:0 "Applying what we have learned from mechanizing our infantry, we can improve our armored vehicles as well."
+Orenburg_special_forces:0 "Special Forces"
+Orenburg_special_forces_desc:0 "We have need of elite forces; mountain troops and paratroopers should be our priority."
+Orenburg_aviation_effort:0 "Aviation Effort"
+Orenburg_aviation_effort_tt:0 "Not enough building slots for §YAir Base§!"
+Orenburg_aviation_effort_desc:0 "Nowhere is technological advances more rapid than in aerial warfare. Aviation is a field any modern nation must master."
+Orenburg_fighter_focus:0 "Fighter Focus"
+Orenburg_fighter_focus_desc:0 "We have not seen that last of dogfights in the Great War. Keeping ahead in the development of fighter planes will give us an edge in the future."
+Orenburg_bomber_focus:0 "Bomber Focus"
+Orenburg_bomber_focus_desc:0 "When people of the future speak of the horror to today's wars, fire raining from the skies will prominently feature. We will do our best to ensure those stories are told by our enemies."
+Orenburg_aviation_effort_2:0 "Aviation Effort II"
+Orenburg_aviation_effort_2_desc:0 "Further advances in aviation will be necessary to integrate our air force well with other branches of the military."
+Orenburg_CAS_effort:0 "CAS Effort"
+Orenburg_CAS_effort_desc:0 "A modern army needs support from vehicles not only on the ground, but also in the air."
+Orenburg_rocket_effort:0 "Rocket Effort"
+Orenburg_rocket_effort_desc:0 "Rocket and jet engines allow for unprecedented speeds for unmanned and manned vessels alike. Pioneering these technologies will allow us to take the enemy by surprise."
+Orenburg_NAV_effort:0 "NAV Effort"
+Orenburg_NAV_effort_desc:0 "Just as the new naval warfare takes place in part beneath the water's surface, part of it takes place in the air above the waters."
+Orenburg_naval_effort:0 "Naval Effort"
+Orenburg_naval_effort_tt:0 "Not enough building slots for §YNaval Dockyards§!"
+Orenburg_naval_effort_desc:0 "The expansion of our navy should be our first priority. Assign all available resources to new Dockyards and research into light surface ships."
+Orenburg_flexible_navy:0 "Flexible Navy"
+Orenburg_flexible_navy_desc:0 "Reinventing naval warfare to account for the advances in submarine technology will allow us to strike efficiently against enemy convoys."
+Orenburg_large_navy:0 "Large Navy"
+Orenburg_large_navy_desc:0 "Adapting our naval doctrines to accommodate large ships and ensuring the safety of our trade convoys will teach us much about what sort of ships we need."
+Orenburg_submarine_effort:0 "Submarine Effort"
+Orenburg_submarine_effort_desc:0 "Submarine warfare is the most exciting naval development since the invention of the torpedo boat. We would do well to not just protect against submarines, but also use them against enemy shipping."
+Orenburg_cruiser_effort:0 "Cruiser Effort"
+Orenburg_cruiser_effort_desc:0 "Before making forays into advanced battleship research, the smaller cruisers are in need of replacement."
+Orenburg_destroyer_effort:0 "Destroyer Effort"
+Orenburg_destroyer_effort_desc:0 "Studying the design and strategic use of submarines, we have also learned how to counter those strategies. Destroyers will be crucial for this."
+Orenburg_capital_ships_effort:0 "Capital Ship Effort"
+Orenburg_capital_ships_effort_desc:0 "The nation with the most battleships will rule the oceans. Battleships and carriers represent the old and the new in naval superiority."
+Orenburg_industrial_effort:0 "Industrial Effort"
+Orenburg_industrial_effort_desc:0 "Focus all our political efforts on building up the civilian industry in a great leap forward."
+Orenburg_industrial_effort_2:0 "Industrial Effort II"
+Orenburg_industrial_effort_2_desc:0 "With iron will and a relentless work ethic, we can mobilize the people in another great industrial effort."
+Orenburg_construction_effort:0 "Construction Effort"
+Orenburg_construction_effort_tt:0 "Not enough building slots for §YCivilian Factories§!"
+Orenburg_construction_effort_desc:0 "Civilian industrial capacity must not be underestimated even when war looms over the world."
+Orenburg_production_effort:0 "Armament Effort"
+Orenburg_production_effort_tt:0 "Not enough building slots for §YMilitary Factory§!"
+Orenburg_production_effort_desc:0 "If you can build tractors, you can build tanks! We must not allow our military production capacity to lag behind."
+Orenburg_construction_effort_2:0 "Construction Effort II"
+Orenburg_construction_effort_2_desc:0 "Continuing to expand our factories will allow us to speed up production of goods for trade and further construction efforts."
+Orenburg_production_effort_2:0 "Armament Effort II"
+Orenburg_production_effort_2_desc:0 "Trying to adapt civilian factories to produce military equipment is inefficient. We should focus on preparing military production now."
+Orenburg_production_effort_3:0 "Armament Effort III"
+Orenburg_production_effort_3_desc:0 "Continued efforts to expand our military factories are necessary to meet the demands for new equipment."
+Orenburg_infrastructure_effort:0 "Infrastructure Effort"
+Orenburg_infrastructure_effort_desc:0 "A country without proper infrastructure cannot pursue advanced projects or constructions."
+Orenburg_infrastructure_effort_tt:0 "Not enough building slots for §YInfrastructure§!"
+Orenburg_synth_oil_effort_tt:0 "Not enough building slots for §YSynthetic Refinery§!"
+Orenburg_infrastructure_effort_2:0 "Infrastructure Effort II"
+Orenburg_infrastructure_effort_2_desc:0 "Extending our infrastructure further will enable the transports and communications necessary for high-tech clandestine projects."
+Orenburg_construction_effort_3:0 "Construction Effort III"
+Orenburg_construction_effort_3_desc:0 "Expansion of our infrastructure network has significantly improved our capacity for construction."
+Orenburg_nuclear_effort:0 "Nuclear Effort"
+Orenburg_nuclear_effort_desc:0 "Standing on the edge of a world-changing discovery, we cannot let others light the fire that may one day consume the Earth."
+Orenburg_extra_tech_slot:0 "Extra Research Slot"
+Orenburg_extra_tech_slot_desc:0 "Our industrial expansion and other recent advances might allow us to conduct more R&D in parallel."
+Orenburg_extra_tech_slot_2:0 "Extra Research Slot II"
+Orenburg_extra_tech_slot_2_desc:0 "The rapid industrialization of our nation has opened up new opportunities in R&D that we should pursue."
+Orenburg_technology_sharing:0 "Technology Sharing"
+Orenburg_technology_sharing_desc:0 "By sharing technological advances with our allies, our whole faction will be able to conduct wartime R&D more efficiently."
+Orenburg_secret_weapons:0 "Secret Weapons"
+Orenburg_secret_weapons_desc:0 "It is tempting to expend all extra resources into developing tanks and planes, but the secret to winning wars lies in whole new fields of science; electronics, rocketry and nuclear research."
+Orenburg_air_innovation:0 "Air Innovations"
+Orenburg_air_innovation_desc:0 "Modern wars cannot be won without dominating the skies. We must do everything in our power to develop the air force!"
+Orenburg_air_innovation_2:0 "Air Innovations II"
+Orenburg_air_innovation_2_desc:0 "Every advantage we can gain in the skies is precious. We should focus all of our efforts on developing our fighters."
+Orenburg_naval_air_effort:0 "Naval Air Effort"
+Orenburg_naval_air_effort_desc:0 "The efficacy of air strikes against naval targets was demonstrated by the Americans already back in 1921. We should not neglect this branch of the Air Force if we intend to wage war on a naval power."

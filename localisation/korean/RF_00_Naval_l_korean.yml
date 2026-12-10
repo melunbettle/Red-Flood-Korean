@@ -1,0 +1,214 @@
+﻿l_korean:
+
+### Ship Namelists ###
+NAME_THEME_ISLANDS:0 "Islands"
+NAME_THEME_ROYAL_BARGE:0 "Royal Barge"
+NAME_THEME_ROYAL_HOUSES:0 "Royal Houses & Nobilities"
+
+### Folders ###
+escort_ships_folder:0 "선박 설계"
+escort_ships_folder_desc:0 "A naval fleet is a crucial part of any country."
+escort_ships_nonmtg_folder:0 "선박 설계"
+escort_ships_nonmtg_desc:0 "An naval fleet is a crucial part of any country."
+
+### Titles and Class Descriptions ###
+
+
+
+
+
+escort_desc:0 "These ships have the primary tasks of protecting larger warships from smaller foes, as well as being able to threaten those larger ships themselves when those vessels lack sufficient escort protection."
+capital_desc:0 "The largest ships in the navy, these have massive firepower and armour, but need protection from small, agile threats."
+
+
+
+SH_battleship:0 "Dreadnought"
+SH_battleship_desc:0 "The largest capital ship with the biggest guns and strongest armour that money can buy. Such an expensive investment deserves proper support of smaller screening ships."
+
+dreadnought:0 "Dreadnought"
+dreadnought_desc:0 "The largest capital ship with the biggest guns and strongest armour that money can buy. Such an expensive investment deserves proper support of smaller screening ships."
+
+
+### MTG Tech Tree Only ###
+cruisers_desc:0 "Escort Cruiser - A light screening vessel. Its primary duty is to shield capital ships from enemy light ships but can also unleash powerful torpedoes that can hurt bigger ships.\n\nCruiser - A larger cruiser with heavy weaponry, that is pretty flexible. A good choice for commerce raiding and nations who can't afford to build larger capital ships."
+heavy_hull_desc:0 "Armoured Cruiser - A medium-sized ships carrying fairly heavy guns. They are best used for engaging smaller warships, though they can also function as budget capital ships.\n\nFast Battleship - A mid-level capital ships with all-round performance. They balance speed, armour, and firepower, but don't excel in any area.\n\nDreadnought - The largest capital ship with the biggest guns and strongest armour that money can buy. Such an expensive investment deserves proper support of smaller screening ships."
+
+
+### Modules ###
+great_war_naval_gunnery:0 "Great War Naval Gunnery"
+great_war_naval_gunnery_desc:0 "Basic design for the training and elevation mechanics of naval guns."
+light_battery_one:0 "Interwar Light Guns"
+light_battery_one_desc:0 "An open, powered mount for a small-caliber gun for use on smaller ships.\n\nMounting this module increases §YLight Gun Attack§!, which helps in engaging enemy §YScreening Ships§!.\n\nMounting a §YLight Medium Battery§! module increases §YLight Gun Attack§!, which helps in engaging enemy §YScreening Ships§!.\n\nA §YSecondary Battery§! allows §YCruisers§! and §YHeavy Ships§! to engage enemy §YScreening Ships§! as secondary targets while dealing damage to another target."
+light_battery_two:0 "Improved Light Guns"
+light_battery_two_desc:0 "A closed, powered mount for a small-caliber gun gives the crew some protection from the elements and shell splinters.\n\nMounting this module increases §YLight Gun Attack§!, which helps in engaging enemy §YScreening Ships§!.\n\nMounting a §YLight Medium Battery§! module increases §YLight Gun Attack§!, which helps in engaging enemy §YScreening Ships§!.\n\nA §YSecondary Battery§! allows §YCruisers§! and §YHeavy Ships§! to engage enemy §YScreening Ships§! as secondary targets while dealing damage to another target."
+light_battery_three:0 "Advanced Light Guns"
+light_battery_three_desc:0 "An advanced twin mount brings significantly more firepower to bear under armoured protection.\n\nMounting this module increases §YLight Gun Attack§!, which helps in engaging enemy §YScreening Ships§!.\n\nMounting a §YLight Medium Battery§! module increases §YLight Gun Attack§!, which helps in engaging enemy §YScreening Ships§!.\n\nA §YSecondary Battery§! allows §YCruisers§! and §YHeavy Ships§! to engage enemy §YScreening Ships§! as secondary targets while dealing damage to another target."
+naval_ammo_one:0 "Interwar Ammunition"
+naval_ammo_one_desc:0 "By fitting a ballistic hood, shells can be made more aerodynamic while still maintaining their armor-piercing performance."
+naval_ammo_two:0 "Improved Ammunition"
+naval_ammo_two_desc:0 "A compromise between armor-piercing performance and explosive power, this shell does significantly more damage after punching through the weak armor of light ships."
+naval_ammo_three:0 "Advanced Ammunition"
+naval_ammo_three_desc:0 "Our advances in radar technology miniaturization lead us to development of proximity fuse for medium sized (5\" and more) artillery guns. First results show increase of effectiveness in comparation with timed/altitude fuses by 700% ! This can now lead to real Dual-Purpose naval guns.\n\n§YTo be able develop miniaturized proximity fuses, we need experience in§! §Radvanced radar technology.§!"
+capital_gunnery_one:0 "Interwar Capital Gunnery"
+capital_gunnery_one_desc:0 "A gigantic turret housing massive guns under heavy armor. \n\nMounting a §YHeavy Battery§! module increases a ship's §YHeavy Gun Attack§!, improving performance against enemy §YCapital Ships§!.\n\nMounting a §YMedium Battery§! module increases §YHeavy Gun Attack§!, which helps with engaging enemy §YCapital Ships§!."
+capital_gunnery_two:0 "Improved Capital Gunnery"
+capital_gunnery_two_desc:0 "Power Rammers increase the loading speed of heavy guns while automatic flash-tight doors improve safety.\n\nMounting a §YHeavy Battery§! module increases a ship's §YHeavy Gun Attack§!, improving performance against enemy §YCapital Ships§!.\n\nMounting a §YMedium Battery§! module increases §YHeavy Gun Attack§!, which helps with engaging enemy §YCapital Ships§!."
+capital_gunnery_three:0 "Advanced Capital Gunnery"
+capital_gunnery_three_desc:0 "Improved Recoil Reduction Mechanisms and delay coils reduce interference of shells in flight and dramatically increase accuracy.\n\nMounting a §YHeavy Battery§! module increases a ship's §YHeavy Gun Attack§!, improving performance against enemy §YCapital Ships§!.\n\nMounting a §YMedium Battery§! module increases §YHeavy Gun Attack§!, which helps with engaging enemy §YCapital Ships§!."
+modern_naval_gunnery:0 "Modern Naval Guns"
+modern_naval_gunnery_desc:0 "Computer controlled fire control, tracking radars, proximity fuses, autoloaders, large calibre propellant casings, high quality materials. All these advances allow to modern guns to reach unthinkable levels of accuracy, rate of fire and destruction against any target on the battlefield."
+early_torpedo:0 "WK Torpedo Design"
+early_torpedo_desc:0 "A self-propelled weapon with an explosive warhead that runs on a pre-determined course until it hits the target below the waterline.\n\nMounting this module on §YLight Ships§! or §YCruisers§! allows them to do significant damage to enemy §YCapital Ships§!."
+snorkel_one:0 "Basic Snorkel"
+snorkel_one_desc:1 "A simple airtube running from the engine room to the control tower. Extended, it allows the submarine to run its engines and charge its engines while still submerged.\n\nMounting this module on §YSubmarines§! reduces their §YVisibility§!, making them harder to detect."
+snorkel_two:0 "Improved Snorkel"
+snorkel_two_desc:1 "An improved design prevents any water from being sucked into the engines and also reduces the radar echo of the snorkel head.\n\nMounting this module on §YSubmarines§! reduces their §YVisibility§!, making them harder to detect."
+
+### Multi-hull Techs ###
+carrier_conversion:0 "Converted Carrier Hull"
+carrier_conversion_desc:0 "Having learned from the experience of using seaplane tenders, those navies with the resources to do so began work on the next generation of ships that could carry aircraft at sea. Unlike their predecessors, these carriers were designed with flight decks to allow for aircraft to both fly off of them and to then return and land on them. Converted from civilian ships and seaplane tenders, most of these ships were limited by having relatively cramped flight decks and hangars, but they definitely demonstrated that ships were capable of effectively operating air complements at sea."
+great_war_heavy_ship_hull:0 "Great War Heavy Hull"
+great_war_heavy_ship_hull_desc:0 "Designed shortly before the Great War began, and completed while it raged, these classes represented the highest level of naval development prior to the start of that conflict. They were the fleet-leading warships of the war, and would remain highly potent long after it ended. While they were notably faster than the Dreadnoughts before them their most notable differentiating feature was their escalated armament- they carried eight to ten main guns, of 14 to 15 inch or equivalent, most in twin turrets but a few in new triple turrets. Their devastating firepower and heavy armour guaranteed that they would be at the heart of their battle fleets, but those continued advances came at quickly escalating prices. Even more so than the warships before them these classes demanded huge investments, though they were only shadow of what was to come."
+great_war_cruiser_hull:0 "Great War Cruiser Hull"
+great_war_cruiser_hull_desc:0 "Better quality armour and the development of steam turbine engines led to the rise of light armoured cruisers. Faster and better protected than protected cruisers, these designs came to supplant them in the 1910s."
+
+### Miscellaneous ###
+fire_fighting_drills:0 "Fire Fighting Drills"
+fire_fighting_drills_desc:0 "Every member of a ship's crew, from the Captain down to the simple sailor, must be able to help in containing and fighting fires onboard the ship."
+separate_fire_mains:0 "Separate Fire Mains"
+separate_fire_mains_desc:0 "By separating the main water lines around the ship, the probability of a hit rendering the ship completely unable to fight fires is much reduced."
+diesel_powered_pumps:0 "Diesel-powered Emergency Pumps"
+diesel_powered_pumps_desc:0 "With heavy pumps usually dependent on the main engines for power, a single and fairly light hit in the engine room may render the ship unable to stay afloat."
+bracket_shooting:0 "Bracket Shooting"
+bracket_shooting_desc:0 "To hit the target, the first step is to straddle it by firing a few guns at a time until the impacts hit on both sides of the target."
+ladder_shooting:0 "Ladder Shooting"
+ladder_shooting_desc:0 "Instead of firing over the target and losing track of the impacts behind the enemy ship, shots are deliberately dropped short of the target and the distance between impact and target measured to determine the range."
+shell_dyes:0 "Shell Dyes"
+shell_dyes_desc:0 "Adding small colour packages to the shells when they are fired colours the impacts around the target and allows multiple ships to engage the same target without being confused by each other's impacts."
+
+### Mines ###
+contact_mine:0 "Contact Mine"
+contact_mine_desc:0 "A simple floating bomb, anchored to the sea floor. The mine explodes when it comes into contact with a ship."
+magnetic_mine:0 "Magnetic Mine"
+magnetic_mine_desc:0 "This sophisticated mine explodes when it detects changes in the magnetic field stemming from a passing ship."
+acoustic_mine:0 "Acoustic Mine"
+acoustic_mine_desc:0 "This type of naval mine detonates when its sensors detect the noise of a nearby ship."
+pressure_mine:0 "Pressure Mine"
+pressure_mine_desc:0 "This highly advanced mine detects small changes in water pressure caused by a ship moving nearby."
+degausing:0 "Degaussing"
+degausing_desc:0 "By installing powerful electro-magnetic coils, a ship's magnetic signature can be dramatically reduced, making it far less vulnerable to magnetic mines."
+torpedo_tube_magazines:0 "Torpedo-tube Mine Deployment"
+torpedo_tube_magazines_desc:0 "Redesigning mines to fit into torpedo tubes allows any submarine to become a minelayer, albeit at the expense of torpedoes carried."
+aerial_mining:0 "Aerial Minelaying"
+aerial_mining_desc:0 "By fitting the mines with a small parachute, they can be safely dropped from airplanes, allowing quick and efficient creation of minefields."
+aerial_demining:0 "Aerial Minesweeping"
+aerial_demining_desc:0 "Airplanes can be fitted with special equipment to detect and safely detonate naval mines from the air."
+
+### Transports ###
+transport_n:0 "Transport Ship"
+transport_n_desc:0 "Ship designed solely for troop movement, without any defensive capabilities."
+landing_craft_n:0 "Landing Craft"
+landing_craft_n_desc:0 "Dedicated invasion craft make landing in hostile territory slightly less of a headache."
+tank_landing_craft_n:0 "Advanced Landing Craft"
+tank_landing_craft_n_desc:0 "Advanced Landing craft means that our boys can get on the beach quicker and more effectively during an invasion."
+
+### MTG Hulls ###
+
+### Light Hulls ###
+
+### Cruiser Hulls ###
+#Heavy Hulls
+
+### Carrier Hulls ###
+
+ship_hull_carrier_conversion_dng:0 "Converted Dreadnought Carrier Hull" #Experimental
+ship_hull_carrier_conversion_dng_desc:0 "The first large aircraft carriers, these ships were built on hulls that were originally intended for capital warships but, for various reasons, converted and completed as carriers. Only a handful of navies built such ships, and their designs varied greatly; their aircraft capacities ranged from the low sixties to over a hundred. There were constants though, such as retained heavily armoured belts and other gun-warship features. Semi-experimental and unreliable, they were still incredibly formidable weapons, and laid the foundations for following generations of fleet carriers."
+
+### Submarine Hulls ###
+
+### MTG Modules ###
+
+### Vanilla Modules ###
+dp_light_battery:0 "127 mm Dual-Purpose Battery"
+dp_light_battery_short:0 "Dual-Purpose Main Battery"
+dp_light_battery_desc:0 "A small gun in a special mount, allowing it to engage airplanes as well as surface targets."
+dp_ship_secondaries:0 "127mm Dual-Purpose Secondary Battery"
+dp_ship_secondaries_short:0 "Dual-Purpose Secondary Battery"
+dp_ship_secondaries_desc:0 "By combining the duties of the heavy anti-air gun and the secondary battery, this mount drastically boosts the anti-air capabilities of a ship while also providing some measure of defence against smaller surface targets."
+ship_sonar_1_short:0 "Sonar I"
+ship_sonar_2_short:0 "Sonar II"
+heavy_ship_engine_5:0 "270,000 Shp Engine"
+heavy_ship_engine_5_short:0 "Heavy Engine V"
+heavy_ship_engine_5_desc:0 "A truly massive powerplant integrating previously experimental engine technologies, this behemoth of an engine will allow even a great dreadnought to make a fair bit of haste."
+
+### Custom modules ###
+
+dp_ship_light_medium_battery:0 "Auto-loader 152mm Dual-Purpose Main Battery"
+dp_ship_light_medium_battery_short:0 "Dual-Purpose Light Medium Battery"
+dp_ship_light_medium_battery_desc:0 "Combination of auto-loading mechanism with high gun angles allow this battery spread dead all over the water, air and ground."
+ship_super_heavy_battery_2:0 "50.8cm Cannon"
+ship_super_heavy_battery_2_short:0 "Super-Heavy Battery II"
+ship_super_heavy_battery_2_desc:0 "As there were sever problems during construction of 18\" guns, designers thought that these guns will be biggest in the world for the end of times. Oh, how wrong they were."
+ship_heavy_medium_battery:0 "254mm Automatized Cannon"
+ship_heavy_medium_battery_short:0 "Cruiser Battery V"
+ship_heavy_medium_battery_desc:0 "Late war advances in material science resulted in fast growth of medium sized gun firepower potential. While some designs were oriented to increase volume of fire while maintaining traditional 8\" caliber, this design aimed for reduction of the weight of battleship grade guns to be able to fit them on smaller hulls."
+ship_armor_shbb_2:0 "534mm Belt/254mm Deck"
+ship_armor_shbb_2_short:0 "Super-Heavy Armour II"
+ship_armor_shbb_2_desc:0 "It is not good to say that you have final solution to the problem, if there is potential of even bigger problem, this happend for example as 20\" guns were introduced and all \"last word\" armour schemes were become obsolete."
+
+### Non-MTG Hulls ### 
+
+### Destroyers ###
+
+
+### Cruisers ###
+
+great_war_cruiser_nonmtg:0 "Great War Cruiser"
+great_war_cruiser_nonmtg_desc:0 "Better quality armour and the development of steam turbine engines led to the rise of light armoured cruisers. Faster and better protected than protected cruisers, these designs came to supplant them in the 1910s."
+interwar_cruiser_nonmtg:0 "Interwar Cruiser"
+interwar_cruiser_nonmtg_desc:0 "The interwar period saw refinements of larger cruisers that had appeared since the Dreadnought Race. With politics and finances still constraining many naval powers, the designs produced were only marginally larger in size than the previous generation, instead seeing upgrades in firepower through the use of eight inch guns or the growing adoption of triple turrets and quadruple torpedo tubes. With the importance of aircraft growing in naval warfare, anti-aircraft armament was also considered, leading to the adoption of high-angle dual-purpose mounts for three-five inch guns, supplemented by a growing array of autocannons."
+advanced_cruiser_nonmtg:0 "Advanced Cruiser"
+advanced_cruiser_nonmtg_desc:0 "Thanks to increased available funding, the new cruisers built at the end of the interwar period and the beginning of the Second Great War saw another slight growth in their size. Once more, while the the primary armament's calibre remained, with few exceptions, in the 7-8 inch range, their firepower was increased further by adding an extra turret or raising the number of guns in each turret if that had not been done in the previous generation. Secondary armaments were further upgraded with further twin dual-purpose guns and even more dedicated anti-aircraft armament, often linked with improved fire controls. This generation also saw the growing adoption of radar systems on cruisers."
+modern_cruiser_nonmtg:0 "Modern Cruiser"
+modern_cruiser_nonmtg_desc:0 "The cruisers of the late-war and early post-war period remained similar to the ones of the early war, while incorporating the numerous lessons learned throughout. With air power confirmed to be one of the greatest threats to ships, designers focused on improving AA capabilities even further through better fire-control, improving coordination between batteries and radar. Some navies also experimented with autoloading mechanisms for the main armament, dramatically improving their rates of fire. The rapid pace of rocket and missile development would eventually prove to be the demise of all-gun ships, including cruisers, making this the last generation of 'old type' cruisers for numerous navies."
+
+### Armoured Cruisers ###
+
+armored_cruiser_1:0 "Great War Armoured Cruiser"
+armored_cruiser_1_desc:0 "In the wake of the Revolution in France, the republican government was left deeply concerned about the shipbuilding capabilities of the Commune. Lacking any real ship production facilities and possessing a limited budget, they were forced to place orders internationally, with the now empty naval yards of the Two Sicilies. Their design was intended as an intermediate class, with the guns and range to fight older battleships on their own terms as well as the speed to chase down lighter cruisers and escape the more modern battleships they had no chance of beating themselves. Quickly nations such as Ukraine, Austria, and the Two Sicilies received several orders for more ships of this variety, saving the shipbuilding facilities and experience these nations could no longer afford to sustain, and seeing a burst in construction at the birth of this new design type."
+armored_cruiser_2:0 "Improved Armoured Cruiser"
+armored_cruiser_2_desc:0 "After the initial wave of armoured cruiser orders from second-rate powers across the world, the design was thoroughly inspected for improvement potential. Better rangefinders were implemented, improvements in triple barreled turret designs were made to reduce weight and improve armour, and additional space was made for more floatplanes to be added to improve the recon ability of the ship. This new generation of designs was widely adopted by South America, where a second naval race had begun to fracture national budgets, as rich nations like Venezuela poured wealth into improving their fleets in the wake of the Chilean revolution."
+armored_cruiser_3:0 "Advanced Armoured Cruiser"
+armored_cruiser_3_desc:0 "Progress in Armoured Cruiser design came with a revaluation of the role of these ships, and with adjustments in the trajectory of previous developments. While they retained the mediocre armour of their predecessors, these ships changed course on the path of their guns, generally moving to reduce barrel diameter in favour of gun designs with increased velocity. Most were armed with six main guns, in double or triple turrets, and most of those guns were 11-12 inches or equivalent."
+armored_cruiser_4:0 "Modern Armoured Cruiser"
+armored_cruiser_4_desc:0 "The evolution of the armoured cruiser, by the mid-1940s, had reached its apex: ships with the speed to hunt cruisers but the firepower to threaten true capital warships enough to keep them on their toes. While the firepower of the ships was less useful with the rise of the Carrier, they found great use in shore bombardment and carrier escort duties. Functionally greatly enlarged cruisers with much heavier armour and guns, most of these ships were armed with six to nine main guns of 11-12 inch or equivalent size; these were extremely high velocity gun designs, allowing for the armour penetration and range to engage battleships respectably while also functioning as an effective lone convoy raider more than capable of dealing with escorting destroyers and lighter cruisers."
+
+### Fast Battleships ###
+
+
+### Dreadnoughts ###
+
+dreadnought_1:0 "Dreadnought"
+dreadnought_1_desc:0 "As the Dreadnought Race reached its height, these true monsters were conceived. Far greater in size and firepower than anything that came before, their cost was staggering, and few nations could afford to even consider constructing them. Nonetheless, those that did found themselves in possession of truly mighty weapons of naval supremacy. Even more so than the generation before them, they suffered from the conditions of their conception. Rushed design work, last minute and improvised redesigns during construction, shortages of the huge amount of resources they required, immense pressure to rush construction, and the sheer size and complexity of their massive mechanisms, all led to design flaws and vulnerabilities beneath their vast armoured hides. These designs were armed with twelve to fifteen 18 inch or equivalent main guns."
+dreadnought_2:0 "Improved Dreadnought"
+dreadnought_2_desc:0 "Once the afterglow of the great Dreadnought Race had faded away, naval designers took stock of the position of dreadnoughts in future planning. Discarding speed as a major goal, with the understanding that the new generation of so-called 'fast battleships' would assume that task, these designs instead focused on extreme, unprecedented, armour protection. Advanced 16 inch guns could equal the armour penetration of 18 inches, while being less expensive. .Drawing lessons from the navies possessing heavy ordinance most of these designs were armed with those types of advanced 16 inch guns, or equivalents, normally arranged in five triple turrets."
+dreadnought_3:0 "Advanced Dreadnought"
+dreadnought_3_desc:0 "Even as most navies, with varying degrees of reluctance and dismay, were forced to concede the ascendancy of carriers over traditional gun warships, some naval designers still dreamed of creating the 'ultimate battleship'. Girded in nearly impenetrable armour, bristling with anti-aircraft batteries, and armed with six triple 16 inch turrets or equivalent extreme armament, these designs represented the very pinnacle of heavy warship design. Conceived in the twilight of the age of gun warships, these designs were seen as obsolete even before their drafting was completed, mainly by the advocates of ascendant airpower."
+
+### Carriers ###
+
+heavy_carrier_1:0 "Experimental Fleet Carrier"
+heavy_carrier_1_desc:0 "The first fleet carriers designed entirely to be such, most of these ships were significantly smaller than their converted dreadnought predecessors, but, due to being intentionally centred on the requirements of naval aviation, were also far more reliable in that role. With better anti-aircraft defenses and properly designed runways, they generally carried around sixty aircraft."
+heavy_carrier_2:0 "Modern Fleet Carrier"
+heavy_carrier_2_desc:0 "Continued development of fleet carrier design led to much larger models, these ships approached the size of the first fleet carriers, while incorporating all of the design improvements made in the intervening years. Most had significant armour protection and withering AA firepower, while also being highly mechanically reliable. However, they had given up their large calibre secondary armament in exchange for dual purpose 100-127mm guns. Their general aircraft capacity was, on average, around eighty."
+
+### Submarines ###
+
+cruiser_submarine_1:0 "Cruiser Submarine"
+cruiser_submarine_1_desc:0 "Significantly larger than preceding submarines,these designs were of 'cruiser' type, designed for long-range independent operations in commerce raiding and intended to be better equipped to handle combat with enemy light warships while surfaced. As such, they carried heavier gun armament, and had improved surface speed. Their submerged capabilities, however, remained limited."
+
+### Other ###
+ship_hull_superdreadnought:0 "Dreadnought"
+ship_hull_superdreadnought_desc:0 "The rapid increase of resources devoted to naval construction after the end of major land conflict during the Great War initially produced these designs, which featured the beginnings of the trends towards sudden growth in size, firepower, armour, calibre and of course, cost. Such vessels set the world's leading naval powers apart from the mere pretenders to greatness, but they had their issues; their rapid development and rushed construction led to design flaws and persistent mechanical problems. These designs were armed with eight to ten 18 inch or equivalent main guns, and had the protection to go toe-to-toe with similarly armed ships. As the Dreadnought Race reached its height, these true monsters were conceived. Far greater in size and firepower than anything that came before, their cost was staggering, and few nations could afford to even consider constructing them. Nonetheless, those that did found themselves in possession of truly mighty weapons of naval supremacy. Even more so than the generation before them, they suffered from the conditions of their conception. Rushed design work, last minute and improvised redesigns during construction, shortages of the huge amount of resources they required, immense pressure to rush construction, and the sheer size and complexity of their massive mechanisms, all led to design flaws and vulnerabilities beneath their vast armoured hides. These designs were armed with twelve to fifteen 18 inch or equivalent main guns."
+modifier_experience_gain_SH_battleship_training_factor:0 "0"
+modifier_experience_gain_SH_battleship_combat_factor:0 "0"
