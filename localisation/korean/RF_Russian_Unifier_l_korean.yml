@@ -40,7 +40,7 @@
  vperedist_mongolia:0 "예프레모프 임명"
  mongolian_protectorate:0 "외몽골 보호령 수립"
  mongolian_republic:0 "자유 몽골"
- form_xinjiang:0 "신강에 성세재 임명"
+ form_xinjiang:0 "신강에 성스차이 임명"
  form_xinjiang_desc:0 "성스차이는 우리와 협력할 가능성이 있음이 입증되었습니다. 그의 과거 이 지역 통치 경험과 이 지역에 대한 우리의 직접적인 통제를 유지하는 데 필요한 노력을 고려할 때, 우리에 대한 충성의 대가로 그의 군벌을 복원하는 것은 현명한 조치일 것입니다."
  RUS_CONQUERS_ARM:0 "@RUS §Y[RUS.GetNameDefCap]§! 측이 §Y러시아 재통일§! 과정에서 @ARM §Y[ARM.GetNameDef]§! 측을 격파했습니다."
  RUS_CONQUERS_GUK:0 "@RUS §Y[RUS.GetNameDefCap]§! 측이 §Y러시아 재통일§! 과정에서 @GUK §Y[GUK.GetNameDef]§! 측을 격파했습니다."

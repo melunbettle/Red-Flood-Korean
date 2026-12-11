@@ -1,0 +1,3644 @@
+{
+  "title": "레드 플러드 한국어 용어집",
+  "source": "https://paratranz.cn/projects/8078/terms",
+  "project_id": 8078,
+  "snapshot_date": "2026-12-11",
+  "term_count": 384,
+  "lookup_principle": "용어집 검색과 적용",
+  "principles_file": "translation-principles.md",
+  "terms": [
+    {
+      "id": 244186,
+      "term": "A New Dawn",
+      "translation": "새로운 여명",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 616932,
+      "term": "Abdülmecid",
+      "translation": "압뒬메지트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 701574,
+      "term": "Accelerationism",
+      "translation": "촉진주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "이념과 정당명"
+      ]
+    },
+    {
+      "id": 1969731,
+      "term": "Accelerationist",
+      "translation": "촉진주의자",
+      "variants": [
+        "Accelerationists"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "촉진주의를 따르는 인물이나 세력을 가리킬 때 사용합니다.",
+      "see_also": [
+        "이념과 정당명"
+      ]
+    },
+    {
+      "id": 239421,
+      "term": "Acre",
+      "translation": "아크레/에이커",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "도시 이름/면적"
+    },
+    {
+      "id": 400492,
+      "term": "admiralty",
+      "translation": "진수부(제독부)",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "일본에 한해서 진수부라는 용어가 적절해 보입니다."
+    },
+    {
+      "id": 1969829,
+      "term": "Agrarian Socialism",
+      "translation": "농본사회주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "프로젝트 안내서와 공통 이념 표기를 따릅니다."
+    },
+    {
+      "id": 1969837,
+      "term": "Agreement",
+      "translation": "협정",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "외교 용어로 쓰일 때 적용합니다.",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 238818,
+      "term": "Alawites",
+      "translation": "알라위",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://namu.wiki/w/%EC%95%8C%EB%9D%BC%EC%9C%84%ED%8C%8C"
+    },
+    {
+      "id": 239626,
+      "term": "Alexander Yaroslavsky",
+      "translation": "알렉산드르 야로슬랍스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244198,
+      "term": "All for God",
+      "translation": "모든 것은 하느님을 위하여",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226118,
+      "term": "Alliance",
+      "translation": "동맹",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 1969820,
+      "term": "Anarchism",
+      "translation": "아나키즘",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다."
+    },
+    {
+      "id": 244200,
+      "term": "and Nothing against Him",
+      "translation": "그리고 무엇도 그분께 반하지 않게",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228606,
+      "term": "Anhui",
+      "translation": "안휘",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 631338,
+      "term": "Annenkov",
+      "translation": "안넨코프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237849,
+      "term": "Annenkov's Forces",
+      "translation": "안닌코프의 군대",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 240033,
+      "term": "Ansaldo",
+      "translation": "안살도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595163,
+      "term": "Anthropophagy",
+      "translation": "식인주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609250,
+      "term": "Apollinaire",
+      "translation": "아폴리네르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244205,
+      "term": "Army Experience Gain",
+      "translation": "육군 경험치 획득량",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 648236,
+      "term": "ASPD",
+      "translation": "사회민주당 구파",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": true,
+      "note": "독일의 구(舊)사회민주당입니다."
+    },
+    {
+      "id": 239416,
+      "term": "Assam",
+      "translation": "아삼",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 269821,
+      "term": "backbencher",
+      "translation": "평의원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238149,
+      "term": "Bainnier",
+      "translation": "바인니애르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://hangulize.org/?lang=vie&word=Bainnier+Auto"
+    },
+    {
+      "id": 239415,
+      "term": "Bangistan",
+      "translation": "방기스탄",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239392,
+      "term": "Basarabia",
+      "translation": "바사라비아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237679,
+      "term": "Beijing",
+      "translation": "북경",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228218,
+      "term": "Beiyang",
+      "translation": "북양",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 400239,
+      "term": "Belukha",
+      "translation": "벨루하",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239410,
+      "term": "Bharat",
+      "translation": "바라트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239417,
+      "term": "Bhutan",
+      "translation": "부탄",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239414,
+      "term": "Bihar",
+      "translation": "비하르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228085,
+      "term": "Biocosmism",
+      "translation": "생명우주론",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 512146,
+      "term": "Birkeneid",
+      "translation": "자작나무 서약",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 240500,
+      "term": "Black Dragon society",
+      "translation": "흑룡회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226144,
+      "term": "Black Hundred",
+      "translation": "검은 백인대",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 230379,
+      "term": "Black Hundredist",
+      "translation": "검은 백인대원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 630235,
+      "term": "Blue Socialism",
+      "translation": "푸른 사회주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238820,
+      "term": "bogdanov",
+      "translation": "보그다노프(황러시아)/바흐다니우(벨라루스)",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237444,
+      "term": "Bretagne",
+      "translation": "브르타뉴",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A5%B4%ED%83%80%EB%89%B4"
+    },
+    {
+      "id": 237446,
+      "term": "Breton",
+      "translation": "브르타뉴어/인",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "인명 앙드레 브르통도 포함될수있는지라 번역시 유의가 필요"
+    },
+    {
+      "id": 239397,
+      "term": "Cape Verde",
+      "translation": "카보베르데",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239154,
+      "term": "Career Profile",
+      "translation": "프로필 전적",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226119,
+      "term": "Carnalism",
+      "translation": "육욕주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 247391,
+      "term": "Carnaliste",
+      "translation": "육욕주의자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237820,
+      "term": "Chairman's Reforms",
+      "translation": "의장의 개혁안",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239866,
+      "term": "chauvinist",
+      "translation": "쇼뱅주의자, 쇼뱅주의",
+      "variants": [
+        "chauvinism",
+        "chauvinistic"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609469,
+      "term": "Chief",
+      "translation": "수장",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226126,
+      "term": "Circle",
+      "translation": "회, 모임, 파",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237822,
+      "term": "Ciscaucasia",
+      "translation": "북캅카스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "일단 이렇게 번역함"
+    },
+    {
+      "id": 244193,
+      "term": "Civilian to Military Factory conversion cost",
+      "translation": "민간공장에서 군수공장으로 전환하는 비용",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 594700,
+      "term": "Collective",
+      "translation": "집산체",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 296426,
+      "term": "Collectivism",
+      "translation": "집산주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226122,
+      "term": "Commissar",
+      "translation": "위원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226124,
+      "term": "Commission",
+      "translation": "위원회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 631592,
+      "term": "Commissioner",
+      "translation": "판무관",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226125,
+      "term": "Committee",
+      "translation": "위원회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226129,
+      "term": "Commonwealth",
+      "translation": "커먼웰스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 226127,
+      "term": "Commune",
+      "translation": "코뮌",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 244171,
+      "term": "Compliance",
+      "translation": "순응도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 240089,
+      "term": "Concordism",
+      "translation": "화합주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969825,
+      "term": "Conservatism",
+      "translation": "보수주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다."
+    },
+    {
+      "id": 247268,
+      "term": "Construction Speed",
+      "translation": "건설 속도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244178,
+      "term": "Construction Speed:",
+      "translation": "건설 속도:",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244175,
+      "term": "Consumer Goods Factory",
+      "translation": "소비재 공장",
+      "variants": [
+        "Consumer Goods Factories"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237988,
+      "term": "Cossack",
+      "translation": "카자크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "우크라이나 일 경우 코자크로 발음"
+    },
+    {
+      "id": 226130,
+      "term": "Council",
+      "translation": "평의회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 244188,
+      "term": "Council of Overseas Territories",
+      "translation": "해외영토위원회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 227941,
+      "term": "Coup",
+      "translation": "정변",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226131,
+      "term": "Coup d'etat",
+      "translation": "정변",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 229821,
+      "term": "Creatorium",
+      "translation": "창조구",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286969,
+      "term": "crony",
+      "translation": "연고주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238121,
+      "term": "Cukurs",
+      "translation": "추쿠르스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://namu.wiki/w/%EB%82%98%EC%B9%98%EC%9D%98%20%EB%82%A8%EB%AF%B8%20%EB%8F%84%EC%A3%BC"
+    },
+    {
+      "id": 244184,
+      "term": "Daily Political Power Cost",
+      "translation": "매일 정치력 비용",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244174,
+      "term": "Daily Political Power Gain",
+      "translation": "매일 정치력 획득",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 701575,
+      "term": "Dashnak",
+      "translation": "다슈나크",
+      "variants": [
+        "Dashnaks"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609474,
+      "term": "Daszynski",
+      "translation": "다신스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 605616,
+      "term": "Death Hussar",
+      "translation": "죽음 후사르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 230158,
+      "term": "decide the rest later",
+      "translation": "나머지는 나중에 생각하지",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244172,
+      "term": "Decision",
+      "translation": "결정",
+      "variants": [
+        "Decisions",
+        "decision"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "결정 탭을 지칭합니다. 한국어는 복수 표현을 잘 구분하지 않기 때문에 그냥 결정들 말고 결정 이라고 번역합시다"
+    },
+    {
+      "id": 226140,
+      "term": "Deed",
+      "translation": "행업, 위업 (제시된 단어들을 그대로 쓰지 아니하더라도 단순한 \"행동\", \"행위\"와는 구별",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969834,
+      "term": "Democracy",
+      "translation": "민주정",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "일반 정치체제 문맥에 씁니다. 동북아 세력과 Democratism 관련 문맥에서는 민주주의를 씁니다.",
+      "see_also": [
+        "이념과 정당명"
+      ]
+    },
+    {
+      "id": 239244,
+      "term": "Democratic Republic",
+      "translation": "민주공화국",
+      "variants": [
+        "Democratic Republics"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969827,
+      "term": "Despotism",
+      "translation": "전제주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다."
+    },
+    {
+      "id": 239407,
+      "term": "Dinia",
+      "translation": "디니아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969819,
+      "term": "District Militias",
+      "translation": "지역 민병대",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "자바이칼의 국가 중점과 국민정신에 반복되는 명칭입니다.",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 238748,
+      "term": "Divine Order",
+      "translation": "신성한 질서",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239038,
+      "term": "Dnieper",
+      "translation": "드네프르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "화자가 우크라이나일경우 드니프르, 폴란드일경우 드니에프르"
+    },
+    {
+      "id": 400494,
+      "term": "Drama on the Deck",
+      "translation": "'바다에서의 드라마'",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "제정 러시아 시절 수병 반란을 다룬 영화 '전함 포템킨'의 act 2 소제목을 인용한 것으로 보입니다. 국내 배급사에서 공식적으로 '바다에서의 드라마' 라 번역하였으므로 이를 따라갑니다."
+    },
+    {
+      "id": 228135,
+      "term": "Drozdovsky",
+      "translation": "드로즈돕스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 631599,
+      "term": "DSP",
+      "translation": "독일 사회당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228061,
+      "term": "DSRP",
+      "translation": "독일 사회공화당/사회공화당 -맥락상 맞는 거 씁시다",
+      "variants": [
+        "Deutsche Sozialrepublikanische Partei"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228259,
+      "term": "Duma",
+      "translation": "두마/의회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "맞는 거 사용합시다"
+    },
+    {
+      "id": 631019,
+      "term": "Dvorniković",
+      "translation": "드보르니코비치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595157,
+      "term": "Dzierżyński",
+      "translation": "지에르진스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231185,
+      "term": "Ego-Futurism",
+      "translation": "자아-미래주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228033,
+      "term": "Empire",
+      "translation": "제국",
+      "variants": [
+        "Imperial State"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226209,
+      "term": "Empire of Japan",
+      "translation": "대일본제국",
+      "variants": [
+        "Imperial Japan",
+        "Japanese Empire"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 606584,
+      "term": "Endeavor",
+      "translation": "각고",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239196,
+      "term": "Endeavour",
+      "translation": "각고/노력",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "짧은 제목과 같은 곳에는 각고를 써주시되 나머지는 알아서 문맥에 맞게 하셔도 좋습니다.____/를 넣은 이유는 문장에도 억지로 각고를 끼워 넣을까봐 해놨습니다."
+    },
+    {
+      "id": 237469,
+      "term": "Enlightened Liberation Front",
+      "translation": "계몽해방전선",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228139,
+      "term": "Entente",
+      "translation": "협상국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239398,
+      "term": "Eritrea",
+      "translation": "에리트레아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 633211,
+      "term": "Erling Falk",
+      "translation": "얼링 포크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 249047,
+      "term": "Ernst Reventlow",
+      "translation": "에른스트 레벤틀로",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237724,
+      "term": "Esdeks",
+      "translation": "에스덱 파벌",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 296840,
+      "term": "Eser",
+      "translation": "사회혁명당(SR)",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226139,
+      "term": "Ethnicity",
+      "translation": "종족",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286970,
+      "term": "Ethos",
+      "translation": "기풍",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595165,
+      "term": "Evidentism",
+      "translation": "증빙교",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239169,
+      "term": "Exile Air Wings",
+      "translation": "망명 비행단",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239170,
+      "term": "Exile Veteran Divisions",
+      "translation": "망명 정예 사단",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239171,
+      "term": "Exiled Veteran Manpower",
+      "translation": "망명 정예 인력",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244203,
+      "term": "Factory Output",
+      "translation": "공장 생산량",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 633212,
+      "term": "Fatherland League",
+      "translation": "조국 동맹",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228217,
+      "term": "Fengtian",
+      "translation": "봉천",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 227943,
+      "term": "Fire On The World",
+      "translation": "불타는 세계",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "이란의 세계 분탕질 작전"
+    },
+    {
+      "id": 633194,
+      "term": "Firebearer",
+      "translation": "불꽃 운반자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 230162,
+      "term": "Flanders",
+      "translation": "블란드렌",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 636650,
+      "term": "FNAG",
+      "translation": "아방가르드 민족전선",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239157,
+      "term": "Focus Tree",
+      "translation": "중점계통도",
+      "variants": [
+        "Focus Trees"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 605650,
+      "term": "folksmoots",
+      "translation": "민속회합",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "이거 고유어인데 그냥 못찾아서 의역함"
+    },
+    {
+      "id": 238124,
+      "term": "Ford-Vairogs",
+      "translation": "포드-바이록스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://en.wikipedia.org/wiki/Ford-Vairogs"
+    },
+    {
+      "id": 244180,
+      "term": "Foreign Subversive Activity",
+      "translation": "외세 전복 활동",
+      "variants": [
+        "Foreign Subversive Activities"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 636173,
+      "term": "Formists",
+      "translation": "형체주의",
+      "variants": [
+        "Formist",
+        "Formism"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "폴란드 아방가르드 아트 풍"
+    },
+    {
+      "id": 1969733,
+      "term": "Fort",
+      "translation": "포르트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": true,
+      "note": "우크라이나 소총 제조사 이름에 적용합니다. 일반명사 fort는 문맥에 따라 ‘요새’로 옮깁니다."
+    },
+    {
+      "id": 597025,
+      "term": "Francois Coli",
+      "translation": "프랑수아 콜리",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231188,
+      "term": "Francophilia",
+      "translation": "프랑스 성애자/ 프랑스 친화적",
+      "variants": [
+        "Francophilic"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "부정적인 경우 전자로 긍정적인 경우에는 후자로하십셔"
+    },
+    {
+      "id": 237673,
+      "term": "Franz Ferdinand",
+      "translation": "프란츠 페르디난트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228364,
+      "term": "Free Creatorium",
+      "translation": "자유 창조구",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226222,
+      "term": "Free Territory",
+      "translation": "자유지구",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238815,
+      "term": "Fujian",
+      "translation": "복건",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231158,
+      "term": "Future Guard",
+      "translation": "미래의 수호대",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228232,
+      "term": "Futurian",
+      "translation": "미래인",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 247094,
+      "term": "Gemingjun",
+      "translation": "혁명군",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://chinese.yabla.com/chinese-english-pinyin-dictionary.php?define=gemingjun"
+    },
+    {
+      "id": 630986,
+      "term": "Georgios",
+      "translation": "요르요스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969835,
+      "term": "Gesture",
+      "translation": "몸짓 / 손짓",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "문맥에 맞는 표현을 씁니다. 예를 들어 화해의 손짓으로 옮길 수 있습니다."
+    },
+    {
+      "id": 630993,
+      "term": "Giotopoulous",
+      "translation": "요토풀로스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 597167,
+      "term": "Goral",
+      "translation": "산악",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "물어보니 이거 산악지방 뜻입니다"
+    },
+    {
+      "id": 230157,
+      "term": "Grant allies their land",
+      "translation": "동맹들에게 땅을 양도하고",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 606582,
+      "term": "Great Gridlock",
+      "translation": "대교착",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "대전쟁 이후 누구도 승리못한 상황"
+    },
+    {
+      "id": 229505,
+      "term": "Great War",
+      "translation": "대전쟁",
+      "variants": [
+        "the Great War",
+        "Weltkrieg"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969830,
+      "term": "Green Ukraine",
+      "translation": "녹우크라이나",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "러시아 극동의 우크라이나계 지역과 세력명입니다."
+    },
+    {
+      "id": 1969831,
+      "term": "Grey Ukraine",
+      "translation": "회우크라이나",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 회우크라이나 지역 및 세력명입니다."
+    },
+    {
+      "id": 249052,
+      "term": "GSR",
+      "translation": "독일 사회혁명민족단",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238813,
+      "term": "Guangdong",
+      "translation": "광동",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 249244,
+      "term": "Guilin",
+      "translation": "계림",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609251,
+      "term": "Guillaume",
+      "translation": "기욤",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239868,
+      "term": "half-kulaks",
+      "translation": "준-쿨라크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228081,
+      "term": "Harbin",
+      "translation": "하르빈",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228607,
+      "term": "Hebei",
+      "translation": "하북",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226120,
+      "term": "Hedonism",
+      "translation": "쾌락주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226142,
+      "term": "Hegemon",
+      "translation": "패자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226141,
+      "term": "Hegemony",
+      "translation": "패권",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 605345,
+      "term": "Hjort",
+      "translation": "요르트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 630221,
+      "term": "holocaust",
+      "translation": "번제",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "홀로코스트 사건이 없던 시기이기 때문에"
+    },
+    {
+      "id": 239162,
+      "term": "host",
+      "translation": "주재국/호스트",
+      "variants": [
+        "host country"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "망명국과 주재국의 관계/게임 방장 https://korean.dict.naver.com/koendict/#/entry/koen/4f0e2856fa374b59820451cc71b49a3e"
+    },
+    {
+      "id": 631663,
+      "term": "Hrodna",
+      "translation": "흐로드나",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238814,
+      "term": "Hunan",
+      "translation": "호남",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239411,
+      "term": "Hyderabad",
+      "translation": "하이데라바드",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 243265,
+      "term": "Hyperborea",
+      "translation": "하이퍼보리아/휘페르보레아",
+      "variants": [
+        "Hyperborean"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "영어:하이퍼 그리스어: 휘페르"
+    },
+    {
+      "id": 616956,
+      "term": "ideomatrix",
+      "translation": "관념적환경",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226146,
+      "term": "IJA",
+      "translation": "대일본제국 육군",
+      "variants": [
+        "Imperial Japanese Army"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226145,
+      "term": "IJN",
+      "translation": "대일본제국 해군",
+      "variants": [
+        "Imperial Japanese Navy"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237475,
+      "term": "Ikhwan",
+      "translation": "이크완",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 249802,
+      "term": "Indian National Congress",
+      "translation": "인도 국민회의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238747,
+      "term": "Indochina",
+      "translation": "인도차이나",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 701511,
+      "term": "Insulinde",
+      "translation": "인술인디아",
+      "variants": [
+        "Insulindian"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228080,
+      "term": "Integrate",
+      "translation": "흡수",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "만약 범민족주의에 기반한, 제국주의적인 확장에 활용되는 국가명일 경우 흡수를 주로 사용하고 이이외에는 통합이라고 합시다"
+    },
+    {
+      "id": 594702,
+      "term": "Intermarium",
+      "translation": "인테르마리움",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228032,
+      "term": "Iran",
+      "translation": "이란",
+      "variants": [
+        "Iranian"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239408,
+      "term": "Islamic Republic",
+      "translation": "이슬람 공화국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228036,
+      "term": "Japan",
+      "translation": "일본",
+      "variants": [
+        "Japanese"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "닛뽄, 니뽄 니혼 이상하게 번역하지 맙시다"
+    },
+    {
+      "id": 237474,
+      "term": "Japanese Puppet Empire",
+      "translation": "일본 식민 제국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244192,
+      "term": "Justify wargoal time",
+      "translation": "전쟁 명분 정당화 시간",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239725,
+      "term": "Józef Piłsudski",
+      "translation": "유제프 피우수트스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231655,
+      "term": "Kadets",
+      "translation": "입헌민주당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237674,
+      "term": "Karl I",
+      "translation": "카를 1세",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 249050,
+      "term": "Karl Radek",
+      "translation": "카를 라데크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244185,
+      "term": "Karl Seitz",
+      "translation": "카를 자이츠",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239405,
+      "term": "Kashmir",
+      "translation": "카슈미르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 230384,
+      "term": "Kavkaz",
+      "translation": "캅카스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238800,
+      "term": "Kavkaz Society",
+      "translation": "캅카스회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238810,
+      "term": "Khwarezm",
+      "translation": "호라즘",
+      "variants": [
+        "Khorezm",
+        "Khwarezem"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595427,
+      "term": "Koc",
+      "translation": "코츠",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 249048,
+      "term": "KPD",
+      "translation": "독일 공산당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 234561,
+      "term": "Krag-Jørgensen",
+      "translation": "크라그-에르겐센",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "노르웨이 표기법(나무위키에서 크라그 에르겐센 문서 참조"
+    },
+    {
+      "id": 646400,
+      "term": "Krajowcy",
+      "translation": "크라요프치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595159,
+      "term": "Kraowcjy",
+      "translation": "크라요프치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238927,
+      "term": "Kyiv",
+      "translation": "크이우",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "전 완장시절 쓰던 표현 그대로 사용",
+      "see_also": [
+        "인명과 지명, 약칭"
+      ]
+    },
+    {
+      "id": 237675,
+      "term": "Laibach",
+      "translation": "라이바흐",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://ko.wikipedia.org/wiki/류블랴나"
+    },
+    {
+      "id": 595158,
+      "term": "Lastouski",
+      "translation": "라스토우스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 386580,
+      "term": "Le Soleil",
+      "translation": "르 솔레유",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969836,
+      "term": "League",
+      "translation": "연맹",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "세력명 문맥의 기본 표기입니다.",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 238783,
+      "term": "Lerroux",
+      "translation": "레룩스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969824,
+      "term": "Liberalism",
+      "translation": "자유주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다."
+    },
+    {
+      "id": 595400,
+      "term": "Liga Mocarstwowa",
+      "translation": "강국연맹",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244173,
+      "term": "Local Factory",
+      "translation": "현지 공장",
+      "variants": [
+        "Local Factories"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244169,
+      "term": "Local Non-core Manpower",
+      "translation": "현지 비핵심 인력",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 646384,
+      "term": "Luckievich",
+      "translation": "루츠케비치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238139,
+      "term": "MAC",
+      "translation": "MAC",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "회사 이름. https://en.wikipedia.org/wiki/Manufacture_d%27armes_de_Ch%C3%A2tellerault"
+    },
+    {
+      "id": 609242,
+      "term": "maid",
+      "translation": "하녀",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969833,
+      "term": "Mantetsu",
+      "translation": "만철",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "남만주철도와 그 세력의 약칭입니다."
+    },
+    {
+      "id": 247334,
+      "term": "Marquis of Extended Grace",
+      "translation": "연은후",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609261,
+      "term": "Masuria",
+      "translation": "마주리아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 605622,
+      "term": "Maurras",
+      "translation": "모라스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 642702,
+      "term": "Mikhnovsky",
+      "translation": "미흐노우스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286545,
+      "term": "Minister-Chairman",
+      "translation": "국무총리",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244194,
+      "term": "Minorities Recognized",
+      "translation": "소수민족 인정",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226143,
+      "term": "Model",
+      "translation": "모델, 모형, -형 (경제, 정부형태, 총기 등의 예시에선 -형이나 모형으로 번역)",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244177,
+      "term": "Modify",
+      "translation": "변동치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228234,
+      "term": "Mohammed",
+      "translation": "모함메드",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "(나라에따라 변동될수있음)"
+    },
+    {
+      "id": 606595,
+      "term": "moloch",
+      "translation": "몰렉",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239624,
+      "term": "Muravyev",
+      "translation": "무라비예프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239615,
+      "term": "Murayev",
+      "translation": "무라예프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 520750,
+      "term": "Mátyás Rákosi",
+      "translation": "마차시 라코시",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 594731,
+      "term": "Naczelnik",
+      "translation": "나첼니크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237467,
+      "term": "Nam Hùng",
+      "translation": "남훙",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228219,
+      "term": "Nanjing",
+      "translation": "남경",
+      "variants": [
+        "Nanking"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226132,
+      "term": "Nation",
+      "translation": "민족, 국가, 국민, 전국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 238785,
+      "term": "National Front",
+      "translation": "국민전선",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244190,
+      "term": "National Spirit",
+      "translation": "국민정신",
+      "variants": [
+        "National Spirits"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237470,
+      "term": "National Vanguard Front",
+      "translation": "민족전위전선",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239418,
+      "term": "Nepal",
+      "translation": "네팔",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595166,
+      "term": "Nequete",
+      "translation": "네케치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 544726,
+      "term": "New Polish",
+      "translation": "노바폴스카",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239625,
+      "term": "Nikolai Fyodorov",
+      "translation": "니콜라이 표도로프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239723,
+      "term": "Non-core",
+      "translation": "비핵심 주",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244176,
+      "term": "Non-core Manpower",
+      "translation": "비핵심 인력",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239387,
+      "term": "North China Plain",
+      "translation": "화북 평원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244199,
+      "term": "Nothing outside of God",
+      "translation": "하느님 외에는 아무 것도 없다",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 400238,
+      "term": "Oirot",
+      "translation": "오이로트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 631010,
+      "term": "Orange Guard",
+      "translation": "주황 수비대",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239413,
+      "term": "Orissa",
+      "translation": "오리사",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 633195,
+      "term": "Ornulf Tigerstedt",
+      "translation": "오르눌프 티게르스테드트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 630992,
+      "term": "Orphists",
+      "translation": "오르페우스 주의자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595167,
+      "term": "Oswald do Andrade",
+      "translation": "오즈와우드 두 안드라지",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 240032,
+      "term": "OTO",
+      "translation": "오데로-테르니-오를란도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239722,
+      "term": "our cores",
+      "translation": "우리의 핵심 주",
+      "variants": [
+        "our core"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 230659,
+      "term": "overman",
+      "translation": "초인",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "Superman 과 동일 하지만 동시에좀더"
+    },
+    {
+      "id": 1969838,
+      "term": "Pact",
+      "translation": "협약",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "외교 용어로 쓰일 때 적용합니다.",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 605373,
+      "term": "pataphysic",
+      "translation": "이상형이상학",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237472,
+      "term": "Pavel Ksenofontov",
+      "translation": "파벨 크세노폰토프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 398533,
+      "term": "PCE",
+      "translation": "에스파냐 공산당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226134,
+      "term": "People's Republic",
+      "translation": "인민공화국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 227938,
+      "term": "Persia",
+      "translation": "페르시아",
+      "variants": [
+        "Persian"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 571501,
+      "term": "Personalism",
+      "translation": "인격주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 269880,
+      "term": "Peter Deunov",
+      "translation": "페터르 다노프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226210,
+      "term": "Policy",
+      "translation": "정책",
+      "variants": [
+        "Policies"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226123,
+      "term": "Political Commissar",
+      "translation": "정치위원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244181,
+      "term": "Political Power Gain",
+      "translation": "정치력 획득",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231304,
+      "term": "politruk",
+      "translation": "정치장교",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286541,
+      "term": "politruks",
+      "translation": "정치장교",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969826,
+      "term": "Polyarchy",
+      "translation": "다두정",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "최신 원문에 쓰이는 공통 정당 이념명입니다."
+    },
+    {
+      "id": 226135,
+      "term": "Popular Republic",
+      "translation": "인민공화국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 1969822,
+      "term": "Popular Socialism",
+      "translation": "인민사회주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "공통 정당 이념 화면의 표기입니다."
+    },
+    {
+      "id": 238772,
+      "term": "Popular State",
+      "translation": "대중국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "大衆國"
+    },
+    {
+      "id": 237852,
+      "term": "Priamuriye",
+      "translation": "프리아무르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002809919"
+    },
+    {
+      "id": 1969823,
+      "term": "Progressivism",
+      "translation": "진보주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다."
+    },
+    {
+      "id": 237769,
+      "term": "Providnyk",
+      "translation": "프로비드닉",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "우크라이나식의 일종의 보즈드와 구별되는 단어인데 영도자라는 뜻이지만 일단 직역하겠습니다"
+    },
+    {
+      "id": 226224,
+      "term": "Provisional Government",
+      "translation": "임시정부",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 605652,
+      "term": "PRRRS",
+      "translation": "프랑스 공화당 급진파 및 급진사회당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228140,
+      "term": "Prussia",
+      "translation": "프로이센",
+      "variants": [
+        "Preussen",
+        "Prussian"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 398532,
+      "term": "PSOE",
+      "translation": "에스파냐 사회주의노동자당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239406,
+      "term": "Punjab",
+      "translation": "펀자브",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 544725,
+      "term": "Putschists",
+      "translation": "반란자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238122,
+      "term": "Püstolkuulipilduja",
+      "translation": "기관단총",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://www.techdico.com/translation/estonian-english/p%C3%BCstolkuulipilduja.html"
+    },
+    {
+      "id": 228230,
+      "term": "Rayism",
+      "translation": "광선주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969828,
+      "term": "Reactionism",
+      "translation": "반동주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다."
+    },
+    {
+      "id": 244182,
+      "term": "Recruitable Population Factor",
+      "translation": "징병 가능 인구 획득치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244189,
+      "term": "Recruitable Population Factor:",
+      "translation": "징병 가능 인구 획득치:",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 229949,
+      "term": "Red Prince",
+      "translation": "붉은 제후",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "미르스키의 별명으로 왕자는 부적합함"
+    },
+    {
+      "id": 631596,
+      "term": "Red Week",
+      "translation": "붉던 한주",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "독일 시작시 정치적인 변동을 의미함 레비 ㅌㅌ 하고 뭐 그런거"
+    },
+    {
+      "id": 298885,
+      "term": "Regenerationist",
+      "translation": "회복주의자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 594790,
+      "term": "Republic of Councils",
+      "translation": "평의회 공화국",
+      "variants": [
+        "Council Republic",
+        "Councils Republic"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244195,
+      "term": "Republican Transformation",
+      "translation": "공화개변",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244202,
+      "term": "Required Garrisons",
+      "translation": "주둔군 수요",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244204,
+      "term": "Research Speed",
+      "translation": "연구 속도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244170,
+      "term": "Resistance Growth Speed",
+      "translation": "저항도 증가 속도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 701572,
+      "term": "Revisionist Socialism",
+      "translation": "수정사회주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "이념과 정당명"
+      ]
+    },
+    {
+      "id": 238749,
+      "term": "Revolutionary",
+      "translation": "혁명",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239409,
+      "term": "Revolutionary Republic",
+      "translation": "혁명공화국",
+      "variants": [
+        "Revolutionary Republics"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231154,
+      "term": "Rodina",
+      "translation": "모국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228138,
+      "term": "Rotfront",
+      "translation": "적색전선",
+      "variants": [
+        "Red front",
+        "Rot front"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286968,
+      "term": "RSDRP",
+      "translation": "러시아 사회민주노동당(RSDRP)",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 240034,
+      "term": "S-A",
+      "translation": "슈나이더-암스트롱",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 230376,
+      "term": "Sanacja",
+      "translation": "사나치아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226137,
+      "term": "Scandal",
+      "translation": "추문",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 630252,
+      "term": "Sejm",
+      "translation": "세임",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238809,
+      "term": "Semyonov",
+      "translation": "세묘노프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226121,
+      "term": "Sensualism",
+      "translation": "감각주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238811,
+      "term": "Shandong",
+      "translation": "산동",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 237676,
+      "term": "Shock and awe",
+      "translation": "충격과 공포",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://en.wikipedia.org/wiki/Shock_and_awe"
+    },
+    {
+      "id": 229548,
+      "term": "Siberia",
+      "translation": "시비리",
+      "variants": [
+        "Siberian"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244197,
+      "term": "Siberian Glory",
+      "translation": "시비리의 영광",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244196,
+      "term": "Siberian Welfare State",
+      "translation": "시비리 복지 국가",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238812,
+      "term": "Sichuan",
+      "translation": "사천",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 631017,
+      "term": "SJNK",
+      "translation": "전유고민족연정",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 646401,
+      "term": "Skirmunt",
+      "translation": "스키르문트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 594709,
+      "term": "Slawek",
+      "translation": "스와베크",
+      "variants": [
+        "Sławek"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595156,
+      "term": "Smigly",
+      "translation": "시미그위",
+      "variants": [
+        "Śmigły"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239214,
+      "term": "Socialist Republic",
+      "translation": "사회주의 공화국",
+      "variants": [
+        "Socialist Republics"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 630989,
+      "term": "Society of Friends",
+      "translation": "친우회",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238141,
+      "term": "Solothurn",
+      "translation": "졸로투른",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://namu.wiki/w/%EC%A1%B8%EB%A1%9C%ED%88%AC%EB%A5%B8%20S-18"
+    },
+    {
+      "id": 239419,
+      "term": "Somaliland",
+      "translation": "소말릴란드",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286546,
+      "term": "Soviet",
+      "translation": "소볘트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239247,
+      "term": "Soviet Republic",
+      "translation": "소볘트 공화국",
+      "variants": [
+        "Soviet Republics"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 594878,
+      "term": "Spain",
+      "translation": "에스파냐",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 236997,
+      "term": "SPD",
+      "translation": "사민당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 631598,
+      "term": "SPFHD",
+      "translation": "단치히 사민당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238750,
+      "term": "Spiridon Merkulov",
+      "translation": "스피리돈 메르쿨로프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 236998,
+      "term": "SRNP",
+      "translation": "사회혁명민족당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244179,
+      "term": "Stability",
+      "translation": "안정도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 595428,
+      "term": "Stachniuk",
+      "translation": "스타흐니우크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609262,
+      "term": "Stanisław",
+      "translation": "스타니스와프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228262,
+      "term": "State Duma",
+      "translation": "국가두마",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "노서아 제국 의회"
+    },
+    {
+      "id": 228265,
+      "term": "Stavka",
+      "translation": "참모본부",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 610144,
+      "term": "Stańczyk",
+      "translation": "스탄치크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228079,
+      "term": "Steppe",
+      "translation": "대초원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244201,
+      "term": "Strength through Unity, Unity through Faith",
+      "translation": "단결을 통한 힘, 신앙을 통한 단결",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228191,
+      "term": "Strengthen",
+      "translation": "강화",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609441,
+      "term": "Stronnictwo Mocarstwowe",
+      "translation": "강권당",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228616,
+      "term": "Sublime",
+      "translation": "숭고한",
+      "variants": [],
+      "part_of_speech": "adj",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228618,
+      "term": "Sublime Porte",
+      "translation": "대재상부/오스만 정부",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609900,
+      "term": "Sun Yat-Sen",
+      "translation": "쑨원",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 229946,
+      "term": "Supreme Soviet",
+      "translation": "최고 소볘트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244191,
+      "term": "Surrender limit",
+      "translation": "항복 한계치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231155,
+      "term": "Svyatogor",
+      "translation": "스뱌토고르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 429337,
+      "term": "Synarchy",
+      "translation": "합치정",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226136,
+      "term": "Syncretism",
+      "translation": "습합주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226138,
+      "term": "Syndicate",
+      "translation": "조합 (혹은 명사형인 신디컷)",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "국호와 조직명"
+      ]
+    },
+    {
+      "id": 1969732,
+      "term": "Szlachta",
+      "translation": "슬라흐타",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "폴란드 귀족 계층을 가리킵니다."
+    },
+    {
+      "id": 595429,
+      "term": "Szukalski",
+      "translation": "수칼스키",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239618,
+      "term": "Tahe",
+      "translation": "타헤",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "지명"
+    },
+    {
+      "id": 238816,
+      "term": "Taiwan",
+      "translation": "대만",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239396,
+      "term": "Tanganyika",
+      "translation": "탕가니카",
+      "variants": [
+        "Tanganyikan"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 243237,
+      "term": "Technate",
+      "translation": "기술국",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 382057,
+      "term": "Technocracy, Incorporated",
+      "translation": "통합,기술관료제",
+      "variants": [
+        "Technocracy, Inc",
+        "Technocracy. Inc"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 286971,
+      "term": "Tektology",
+      "translation": "테크톨로지적",
+      "variants": [
+        "Tektological"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238817,
+      "term": "The Fate of",
+      "translation": "의 운명",
+      "variants": [],
+      "part_of_speech": "adj",
+      "case_sensitive": false,
+      "note": "annexation번역 위한거"
+    },
+    {
+      "id": 1969832,
+      "term": "Third Internationale",
+      "translation": "제3인터내셔널",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 세력명입니다."
+    },
+    {
+      "id": 231303,
+      "term": "Tiflis",
+      "translation": "티플리스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 234526,
+      "term": "Torpedo Tubes",
+      "translation": "어뢰 발사관",
+      "variants": [
+        "Torpedo Launcher",
+        "Torpedo Launchers",
+        "Torpedo Tube"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://ko.wikipedia.org/wiki/%EC%96%B4%EB%A2%B0%EB%B0%9C%EC%82%AC%EA%B4%80"
+    },
+    {
+      "id": 605350,
+      "term": "Tranmael",
+      "translation": "트란멜",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 226133,
+      "term": "Trans",
+      "translation": "자-",
+      "variants": [],
+      "part_of_speech": "adj",
+      "case_sensitive": false,
+      "note": "지역 + 나라에서만 자라는 명칭으로 통일합니다"
+    },
+    {
+      "id": 699887,
+      "term": "Transkbaikal",
+      "translation": "자바이칼",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239612,
+      "term": "Transsib",
+      "translation": "자시비리",
+      "variants": [
+        "TransSib"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239412,
+      "term": "Travancore",
+      "translation": "트라방코르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 701576,
+      "term": "Tseghakronist",
+      "translation": "체하크론주의자",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://en.wikipedia.org/wiki/Hetanism , https://en.wikipedia.org/wiki/Tseghakronism"
+    },
+    {
+      "id": 239203,
+      "term": "Turkestan",
+      "translation": "튀르키스탄",
+      "variants": [
+        "Turkestani",
+        "Turkestana",
+        "Turkistonliklar"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239391,
+      "term": "Turkmenistan",
+      "translation": "튀르크메니스탄",
+      "variants": [
+        "Turkmen"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 296828,
+      "term": "UGT",
+      "translation": "노동자 총연맹",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 633188,
+      "term": "ulema",
+      "translation": "울라마",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 612111,
+      "term": "Union of Trade Unions",
+      "translation": "노조총연합",
+      "variants": [
+        "ZZZ"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "ZZZ라고 폴란드 총노조 연합 단체임"
+    },
+    {
+      "id": 244187,
+      "term": "Unstoppable Machinery",
+      "translation": "멈출 수 없는 기계",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238123,
+      "term": "Vairogs",
+      "translation": "바이록스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 605522,
+      "term": "Valentine de Saint-Point",
+      "translation": "발랑틴 드 생푸앙",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 1969821,
+      "term": "Vanguard Socialism",
+      "translation": "전위사회주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "레드 플러드의 공통 정당 이념명입니다.",
+      "see_also": [
+        "이념과 정당명"
+      ]
+    },
+    {
+      "id": 239727,
+      "term": "Vickers",
+      "translation": "비커스",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609260,
+      "term": "Vistula",
+      "translation": "비스툴라, 비스와",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "폴란드인이말하면 비스와 아니면 전부 비스툴라"
+    },
+    {
+      "id": 630115,
+      "term": "Vitalism",
+      "translation": "활력주의",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 225701,
+      "term": "Volga Germany",
+      "translation": "볼가 독일",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 231153,
+      "term": "Vozhd",
+      "translation": "보즈드",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 544730,
+      "term": "Vođz",
+      "translation": "보드즈",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "유고슬라비아식 보즈드"
+    },
+    {
+      "id": 239616,
+      "term": "Vperedists",
+      "translation": "전진주의(자)",
+      "variants": [
+        "Vperedism",
+        "Vperedist",
+        "Vperedisms",
+        "Vpered"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 238789,
+      "term": "wallachia",
+      "translation": "발라히아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://namu.wiki/w/%EC%99%88%EB%9D%BC%ED%82%A4%EC%95%84%20%EA%B3%B5%EA%B5%AD"
+    },
+    {
+      "id": 230160,
+      "term": "Wallonia",
+      "translation": "왈로니",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228164,
+      "term": "Warschauer Vertrag",
+      "translation": "바르샤바 조약",
+      "variants": [
+        "Warsaw Pact"
+      ],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 247267,
+      "term": "Weekly Manpower",
+      "translation": "매주 인력 변동치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 244183,
+      "term": "Weekly Stability",
+      "translation": "주간 안정도",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 606583,
+      "term": "whitepeace",
+      "translation": "무조건 평화",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 609259,
+      "term": "Winkelried",
+      "translation": "빈켈리에트",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "폴란드에서 만 거의 쓰여서 폴란드 식으로 발음"
+    },
+    {
+      "id": 595155,
+      "term": "Witkacy",
+      "translation": "비트카치",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 239402,
+      "term": "Yan Xishan",
+      "translation": "옌시산",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "인명과 지명, 약칭"
+      ]
+    },
+    {
+      "id": 239388,
+      "term": "Yangtze",
+      "translation": "장강",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "양쯔강"
+    },
+    {
+      "id": 631012,
+      "term": "Yanko Sakazov",
+      "translation": "얀코 사카조프",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 594704,
+      "term": "Zadruga",
+      "translation": "자드루가",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 228258,
+      "term": "Zemsky Sobor",
+      "translation": "젬스키 소보르",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "러시아 제국의 원로회나 추밀원 비슷한 거, 두마는 아님"
+    },
+    {
+      "id": 239401,
+      "term": "Zhang Zuolin",
+      "translation": "장쭤린",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "",
+      "see_also": [
+        "인명과 지명, 약칭"
+      ]
+    },
+    {
+      "id": 228233,
+      "term": "Zheltorossiya",
+      "translation": "황러시아",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 481099,
+      "term": "Zhili",
+      "translation": "직례",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": 247333,
+      "term": "Zhu Yuxun",
+      "translation": "주위쉰",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": "https://namu.wiki/w/%ED%8B%80:%EC%97%AD%EB%8C%80%20%EC%B2%AD%20%EC%97%B0%EC%9D%80%ED%9B%84",
+      "see_also": [
+        "인명과 지명, 약칭"
+      ]
+    },
+    {
+      "id": 631013,
+      "term": "Zlatarog",
+      "translation": "즐라토로크",
+      "variants": [],
+      "part_of_speech": "noun",
+      "case_sensitive": false,
+      "note": ""
+    }
+  ]
+}
